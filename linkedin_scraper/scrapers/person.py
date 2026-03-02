@@ -8,7 +8,7 @@ from playwright.async_api import Page
 from .base import BaseScraper
 from ..models import Person, Experience, Education, Accomplishment, Interest, Contact
 from ..callbacks import ProgressCallback, SilentCallback
-from ..core.exceptions import ScrapingError
+from ..core.exceptions import ScrapingError, RateLimitError
 
 logger = logging.getLogger(__name__)
 
@@ -54,8 +54,8 @@ class PersonScraper(BaseScraper):
             await self.page.wait_for_selector("main", timeout=10000)
             await self.wait_and_focus(1)
 
-            # Get name and location
-            name, location = await self._get_name_and_location()
+            # Get top card details
+            name, headline, location = await self._get_name_headline_and_location()
             await self.callback.on_progress(f"Got name: {name}", 20)
 
             # Check open to work
@@ -90,6 +90,7 @@ class PersonScraper(BaseScraper):
             person = Person(
                 linkedin_url=linkedin_url,
                 name=name,
+                headline=headline,
                 location=location,
                 about=about,
                 open_to_work=open_to_work,
@@ -105,21 +106,30 @@ class PersonScraper(BaseScraper):
 
             return person
 
+        except RateLimitError:
+            raise
         except Exception as e:
             await self.callback.on_error(e)
             raise ScrapingError(f"Failed to scrape person profile: {e}")
 
-    async def _get_name_and_location(self) -> tuple[str, Optional[str]]:
-        """Extract name and location from profile."""
+    async def _get_name_headline_and_location(
+        self,
+    ) -> tuple[str, Optional[str], Optional[str]]:
+        """Extract name, headline, and location from profile."""
         try:
             name = await self.safe_extract_text("h1", default="Unknown")
+            headline = await self.safe_extract_text(".text-body-medium.break-words", default="")
             location = await self.safe_extract_text(
                 ".text-body-small.inline.t-black--light.break-words", default=""
             )
-            return name, location if location else None
+            return (
+                name,
+                headline if headline else None,
+                location if location else None,
+            )
         except Exception as e:
-            logger.warning(f"Error getting name/location: {e}")
-            return "Unknown", None
+            logger.warning(f"Error getting top card details: {e}")
+            return "Unknown", None, None
 
     async def _check_open_to_work(self) -> bool:
         """Check if profile has open to work badge."""

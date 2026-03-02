@@ -1,0 +1,148 @@
+{
+  "success": {
+    "https://www.linkedin.com/in/williamhgates/": {
+      "message": "This is a sample response. To unlock full access, please book a call with our sales team: https://contactout.com/meeting?utm_source=api-access",
+      "status_code": 200,
+      "profile": {
+        "url": "https://www.linkedin.com/in/example-person",
+        "email": [
+          "email1@example.com",
+          "email2@gmail.com"
+        ],
+        "work_email": [
+          "email1@example.com"
+        ],
+        "personal_email": [
+          "email2@gmail.com"
+        ],
+        "phone": [
+          "+1234567891"
+        ],
+        "github": [
+          "github_name"
+        ],
+        "twitter": [
+          "twitter_username"
+        ],
+        "full_name": "Example Person",
+        "headline": "Manager, Business Operations & Marketing at OBM",
+        "industry": "Broadcast Media",
+        "company": {
+          "name": "Legros, Smitham and Kessler",
+          "url": "https://www.linkedin.com/company/legros-smitham-and-kessler",
+          "linkedin_company_id": 12345678,
+          "domain": "legros.com",
+          "email_domain": "legros.com",
+          "overview": "Legros, Smitham and Kessler is a publicly traded healthcare company specializing in pharmaceuticals, biotechnology, and medical devices. Founded in 2007 and headquartered in the United States, they are committed to advancing medical innovation and improving patient outcomes.",
+          "type": "Public Company",
+          "size": 50,
+          "country": "United States",
+          "revenue": 6101000,
+          "founded_at": 2007,
+          "industry": "Healthcare",
+          "headquarter": "535 Kuhic Gardens Apt. 044",
+          "website": "http://www.legros.com",
+          "logo_url": "https://images.contactout.com/companies/25a15bc967bb55931fd47f7437aadbfe",
+          "specialties": [
+            "Healthcare",
+            "Medical",
+            "Pharmaceuticals",
+            "Biotechnology",
+            "Medical Devices"
+          ],
+          "locations": [
+            "426 Lyda Unions, 551, Janniefort, New Hampshire, 56941-1470, Nicaragua",
+            "308 Cassandra Harbor Apt. 751, 78817, Darionburgh, Louisiana, 18743, Timor-Leste"
+          ]
+        },
+        "location": "Bermuda",
+        "languages": [
+          {
+            "name": "English",
+            "proficiency": "Full professional proficiency"
+          }
+        ],
+        "country": "United States",
+        "summary": "An experienced professional with over 19 years in Marketing (digital, print, radio, television), Communications, Content Creation, Copy Writing, Website Maintenance, Social Media Exploitation, Relationship Building, Business Development, Business Operations, Training and Leadership.\\n",
+        "experience": [
+          {
+            "start_date": "20204",
+            "end_date": "202112",
+            "title": "Manager, Business Operations & Marketing",
+            "summary": "Established in 1936, OBMI is a global master planning, architecture and design firm, with a rich history of shaping the architectural landscape of Bermuda. Within the firm, I support the OBMI Bermuda office on a multi-faceted level. My commitment to relationship building & client management, together with my passion and proficiency in marketing & communications, allows me to be an integral member of the team. Currently, my mandates include:Marketing\tLead all marketing initiatives for the OBMI Bermuda office\tCreation all print and digital ads for the local market\tCreate, design and execute the quarterly newsletter\tCopy & creative of OBMI Bermuda articles for local and international publication\tManage Google My Business content\tOversee see all aspects of the OBMI Bermuda website\tCapture and analyze various metrics to identify areas of enhancement\tExplore industry trends, best practices and innovative marketing solutions for potential adoptionBusiness Operations\tProject management \tClient relationship management\tVendor & consultant management\tOffice administration\tPrimary point of contact for Bermuda office\tCollaborate with corporate office in Miami on marketing & company-wide initiatives/roll-outs",
+            "locality": "Hamilton, Bermuda",
+            "company_name": "OBM International",
+            "linkedin_url": "https://www.linkedin.com/company/obm-international",
+            "domain": "obm.international",
+            "logo_url": "https://images.contactout.com/companies/25a15bc967bb55931fd47f7437aadbfe",
+            "start_date_year": 2020,
+            "start_date_month": 4,
+            "end_date_year": 2021,
+            "end_date_month": 12,
+            "is_current": false
+          }
+        ],
+        "education": [
+          {
+            "field_of_study": "Journalism",
+            "description": null,
+            "start_date_year": "2002",
+            "end_date_year": "2004",
+            "degree": "Journalism",
+            "school_name": "George Brown College"
+          }
+        ],
+        "skills": [
+          "Digital Marketing",
+          "Content Creation",
+          "Business Development",
+          "Project Management",
+          "Client Relationship Management"
+        ],
+        "certifications": [
+          {
+            "name": "Project Management Professional (PMP)",
+            "authority": "Project Management Institute",
+            "license": "12345678",
+            "start_date_year": 2018,
+            "start_date_month": 1,
+            "end_date_year": 2024,
+            "end_date_month": 1
+          }
+        ],
+        "publications": [
+          {
+            "url": "https://example.com/publication1",
+            "title": "The Future of Digital Marketing",
+            "description": "An in-depth analysis of emerging trends in digital marketing and their impact on business growth.",
+            "publisher": "Marketing Monthly",
+            "authors": [
+              "Example Person",
+              "Co-Author Name"
+            ],
+            "published_on_year": 2022,
+            "published_on_month": 5,
+            "published_on_day": 10
+          }
+        ],
+        "projects": [
+          {
+            "title": "Website Redesign Project",
+            "description": "Led a team of designers and developers to completely revamp the company's website, resulting in a 40% increase in user engagement.",
+            "start_date_year": 2019,
+            "start_date_month": 6,
+            "end_date_year": 2020,
+            "end_date_month": 2
+          }
+        ],
+        "followers": 1000,
+        "job_function": "Design",
+        "seniority": "Manager",
+        "work_status": "open_to_work",
+        "profile_picture_url": "https://images.contactout.com/profiles/ca33f14227b1e5d3a1d53b0b5ca36fc8",
+        "updated_at": "2024-01-01 00:00:00"
+      }
+    }
+  },
+  "failed": {}
+}

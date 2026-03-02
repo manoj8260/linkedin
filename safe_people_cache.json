@@ -1,0 +1,12 @@
+{
+  "https://www.linkedin.com/in/williamhgates/": {
+    "status": "rate_limited",
+    "updated_at": "2026-02-28T16:12:57",
+    "error": "Failed to scrape person profile: Rate limit message detected on page."
+  },
+  "https://www.linkedin.com/in/shrikant-ramachandran-2716448/": {
+    "status": "rate_limited",
+    "updated_at": "2026-02-28T16:25:35",
+    "error": "Failed to scrape person profile: Rate limit message detected on page."
+  }
+}
